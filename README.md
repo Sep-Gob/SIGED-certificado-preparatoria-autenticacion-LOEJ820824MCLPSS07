@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-LOEJ820824MCLPSS07
+LOEJ820824MCLPSS07
